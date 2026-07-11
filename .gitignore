@@ -1,0 +1,33 @@
+# Veri Setleri (Data)
+data/
+datasets/
+augeropendata/
+*.csv
+*.json
+*.zip
+*.tar.gz
+
+# Kaydedilmiş Modeller
+*.pth
+*.pt
+*.onnx
+
+# Python Önbellek Dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Sanal Ortam (Virtual Environment)
+venv/
+env/
+.env
+
+# İşletim Sistemi Kalıntıları
+.DS_Store
+Thumbs.db
+.vscode
+
+# Notebook ve Streamlit
+.ipynb_checkpoints/
+.streamlit/
