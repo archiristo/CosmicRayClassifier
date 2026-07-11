@@ -8,7 +8,6 @@ augeropendata/
 *.tar.gz
 
 # Kaydedilmiş Modeller
-*.pth
 *.pt
 *.onnx
 
